@@ -145,3 +145,6 @@ ZVM_INIT_MODE=sourcing
 ZVM_VI_EDITOR=nvim
 
 source $MYZSH_PATH/init.zsh
+
+# 通过 .mzshrc 加载自定义配置, 这样就可以放心直接同步 dotfiles 了
+[ -f "$HOME/.mzshrc" ] && source "$HOME/.mzshrc" 
