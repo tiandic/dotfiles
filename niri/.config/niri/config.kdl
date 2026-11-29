@@ -674,6 +674,5 @@ window-rule {
 spawn-at-startup "fcitx5" "-d"
 spawn-at-startup "clipse" "--listen"
 spawn-at-startup "awww-daemon"
-spawn-at-startup "flclash"
 spawn-sh-at-startup "$HOME/.config/niri/scripts/niri_frist_maxsize.py"
 spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
